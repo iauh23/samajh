@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-v1.0.0--rc1-blue" alt="Version">
+  <img src="https://img.shields.io/badge/version-v1.0.0-blue" alt="Version">
   <img src="https://img.shields.io/github/actions/workflow/status/iauh23/samajh/ci.yml?label=CI" alt="CI">
   <img src="https://img.shields.io/badge/tests-pytest%20%C2%B7%20vitest%20%C2%B7%20playwright-3fb68b" alt="Tests">
   <img src="https://img.shields.io/badge/next.js-16-000?logo=next.js" alt="Next.js 16">
